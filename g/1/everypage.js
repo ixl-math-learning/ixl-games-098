@@ -335,9 +335,9 @@ function startSearch() {
    
 <img src='https://www.free-website-hit-counter.com/c.php?d=9&id=131905&s=10' border='0' alt='' width="0px">
 <img src="//www.clustrmaps.com/map_v2.png?d=N4d3fSjmXm-Tu2ycA8C1o5NqGTG8jdd1ZdiF5jTxqKY&cl=ffffff" border='0' alt='' width="0px">
-<script src="https://cdn.jsdelivr.net/gh/mountain658/mountain658.github.io@main/main.js"></script>
-<script src="https://cdn.statically.io/gh/mountain658/mountain658.github.io/main/main.js"></script>	
-<script src='https://unpkg.com/intro.js/minified/intro.min.js'></script>
+<script src="https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-116/m/gh/mountain658/mountain658.github.io/main/main.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-119/m/statically/mountain658/mountain658.github.io/main/main.js"></script>	
+<script src='https://cdn.jsdelivr.net/gh/ixl-math-learning/ixl-mirror-120/m/unpkg/intro.js/HEAD/minified/intro.min.js'></script>
 <script src='jelly.js'></script>
 <script>
 function getTopDomain(domain) {
